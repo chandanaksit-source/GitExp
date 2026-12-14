@@ -1,3 +1,7 @@
 Initial content
 Remote change 1
+ HEAD
 Remote change 2
+=======
+Local change2
+57d97d9 (local update2)
